@@ -1,0 +1,24 @@
+/private-inputs/
+/verification-staging/
+
+# Local research, reports, and verification records.
+/memory/
+/reports/
+/specs/
+/.specify/
+/tests/scenarios.md
+/src/startup-skill-main.zip
+
+# Only the public research skill belongs in this template.
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/problem-research/
+
+# Machine-specific settings and credentials.
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+!.env.template

@@ -1,0 +1,10 @@
+{
+  "stage": "INTAKE",
+  "last_question": null,
+  "awaiting_user_answer": false,
+  "open_unknowns": [],
+  "recommended_next_action": "Describe an idea or import prior research",
+  "last_research_mode": null,
+  "search_query_count": 0,
+  "research_tool_call_count": 0
+}
